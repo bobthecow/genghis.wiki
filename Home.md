@@ -10,7 +10,7 @@
 </IfModule>
 ```
 
-Uncomment the `RewriteBase` directive if you're serving Genghis from a subdirectory.
+Uncomment and update the `RewriteBase` directive if you're serving Genghis from a subdirectory.
 
 
 ### nginx configuration
