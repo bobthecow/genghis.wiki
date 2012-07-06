@@ -1,5 +1,7 @@
 ### Apache configuration
 
+Use the supplied `.htaccess` file, or add this to your Apache virtual host config:
+
 ```
 <IfModule mod_rewrite.c>
     RewriteEngine On
