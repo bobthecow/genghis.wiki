@@ -41,5 +41,3 @@ Replace `root` with the path to your genghis directory, and replace the `fastcgi
 ```
 php -S localhost:8000 genghis.php
 ```
-
-_Note that this method is available in the `develop` version, or `v1.5.0` when it is released._
