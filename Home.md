@@ -14,6 +14,12 @@ Use the supplied `.htaccess` file, or add this to your Apache virtual host confi
 
 Uncomment and update the `RewriteBase` directive if you're serving Genghis from a subdirectory.
 
+If you're authenticating against a database, Apache has trouble with URL encoded slashes by default. Work around this by [setting `AllowEncodedSlashes` to `NoDecode`](http://httpd.apache.org/docs/2.2/mod/core.html#AllowEncodedSlashes) in your server or virtual host config:
+
+```
+AllowEncodedSlashes NoDecode
+```
+
 
 ### nginx configuration
 
