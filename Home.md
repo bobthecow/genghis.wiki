@@ -19,7 +19,23 @@ If you're authenticating against a database, Apache has trouble with URL encoded
 ```
 AllowEncodedSlashes NoDecode
 ```
+### Apache 2.4 configuration 
+add /etc/httpd/conf.d/genghis.conf  with this content: 
+```
+Alias /genghis /home/sergio/genghis
+<Directory /home/sergio/genghis>
+    DirectoryIndex genghis.php
+    Require all granted
+    <IfModule mod_rewrite.c>
+        RewriteEngine On
+        RewriteBase /genghis
 
+        RewriteCond %{REQUEST_FILENAME} !-f
+        RewriteRule (.*) genghis.php/$1 [L,QSA]
+    </IfModule>
+</Directory>
+```
+change /home/sergio with directory that owns  genghis.php
 
 ### nginx configuration
 
