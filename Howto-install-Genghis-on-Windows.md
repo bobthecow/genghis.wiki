@@ -4,8 +4,9 @@
 2. Install Ruby DevKit, [instructions here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit#wiki-installation-instructions)  
    inside a directory **without** spaces (e.g. not Program Files)
 
-3. Install extra dependencies:  
+3. Install Genghis and extra dependencies:  
    ```sh
+   gem install genghis
    gem install windows-pr
    gem install win32-process.
    ```
