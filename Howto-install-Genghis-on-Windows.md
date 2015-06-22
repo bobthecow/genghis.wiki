@@ -8,7 +8,7 @@
    ```sh
    gem install genghis
    gem install windows-pr
-   gem install win32-process.
+   gem install win32-process
    ```
 
 4. Run Genghis:
