@@ -62,15 +62,15 @@ Replace `root` with the path to your genghis directory, and replace the `fastcgi
 
 ```
 server {
-        location /mongo {
-        	fastcgi_pass unix:/var/run/php5-fpm.sock;
-         	include fastcgi_params;
+    location /subdirectory {
+        fastcgi_pass unix:/var/run/php5-fpm.sock;
+        include fastcgi_params;
 
-		fastcgi_split_path_info ^/(subdirectory)(/?.+)$;
-		fastcgi_param SCRIPT_FILENAME $document_root/subdirectory/genghis.php;
-		fastcgi_param SCRIPT_NAME /subdirectory/genghis.php;
-		fastcgi_param PATH_INFO $fastcgi_path_info;
-    	}
+	fastcgi_split_path_info ^/(subdirectory)(/?.+)$;
+	fastcgi_param SCRIPT_FILENAME $document_root/subdirectory/genghis.php;
+	fastcgi_param SCRIPT_NAME /subdirectory/genghis.php;
+	fastcgi_param PATH_INFO $fastcgi_path_info;
+    }
 }
 ```
 
